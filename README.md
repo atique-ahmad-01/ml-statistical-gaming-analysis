@@ -39,3 +39,5 @@ ml-statistical-gaming-analysis/
 
 - **[ANOVA & Chi-Square Analysis Report](./reports/ANOVA_CHI_SQUARE_DOC.md)**  
   Detailed statistical analysis of the dataset, including ANOVA tests for playtime across game genres and Chi-Square tests for gender versus engagement level, with visualizations and key findings.
+
+- **[Final Report](./reports/Final_Reports.pdf)**  
